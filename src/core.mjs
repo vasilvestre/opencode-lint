@@ -14,19 +14,21 @@ const CD_PREFIX = /^\s*(?:cd|pushd)\s+[^\s;&|]+\s*(?:&&|;)\s*/;
 export function shapeOf(command, wrappers = DEFAULTS.wrappers) {
   let rest = String(command ?? "").replace(ASSIGNMENT, "").replace(CD_PREFIX, "");
   let token = "";
+  let wrapped = false;
   for (let i = 0; i < 6; i += 1) {
     const words = rest.split(/[\s;|&<>()]+/).filter(Boolean);
-    if (words.length === 0) return { token: "", args: "" };
+    if (words.length === 0) return { token: "", args: "", wrapped };
     token = words[0];
     const base = token.split("/").pop();
     if (!wrappers.includes(base)) {
-      return { token: base, args: rest.slice(rest.indexOf(token) + token.length) };
+      return { token: base, args: rest.slice(rest.indexOf(token) + token.length), wrapped };
     }
+    wrapped = true;
     rest = rest.slice(rest.indexOf(token) + token.length);
     // A wrapper carries its own flags and numbers: `sudo -E`, `nice -n 10`, `xargs -0`.
     rest = rest.replace(/^\s*(?:-\S+\s+|\d+\s+)+/, "");
   }
-  return { token: token.split("/").pop(), args: "" };
+  return { token: token.split("/").pop(), args: "", wrapped };
 }
 
 export function isError(status) {
@@ -46,6 +48,7 @@ export function analyze(records, config = {}) {
   const cfg = { ...DEFAULTS, ...config, errorRate: { ...DEFAULTS.errorRate, ...(config.errorRate || {}) } };
   const total = records.length;
   const counts = new Map();
+  const bare = new Map();
   const errorCounts = new Map();
   const sessions = new Set();
   const tokenSessions = new Map();
@@ -53,10 +56,11 @@ export function analyze(records, config = {}) {
   const thrash = new Map();
 
   for (const record of records) {
-    const { token } = shapeOf(record.command, cfg.wrappers);
+    const { token, wrapped } = shapeOf(record.command, cfg.wrappers);
     if (!token) continue;
     sessions.add(record.session);
     counts.set(token, (counts.get(token) || 0) + 1);
+    if (!wrapped) bare.set(token, (bare.get(token) || 0) + 1);
     if (!tokenSessions.has(token)) tokenSessions.set(token, new Set());
     tokenSessions.get(token).add(record.session);
     if (isError(record.status)) errorCounts.set(token, (errorCounts.get(token) || 0) + 1);
@@ -73,7 +77,8 @@ export function analyze(records, config = {}) {
       return {
         token,
         count,
-        share: total ? count / total : 0,
+        bare: bare.get(token) || 0,
+        share: total ? (bare.get(token) || 0) / total : 0,
         errors: errorCounts.get(token) || 0,
         errorShare: count ? (errorCounts.get(token) || 0) / count : 0,
         alternative: rule?.alt ?? null,
@@ -91,10 +96,11 @@ export function analyze(records, config = {}) {
         severity: severityOf(row.share),
         token: row.token,
         count: row.count,
+        bare: row.bare,
         share: row.share,
         alternative: row.alternative,
         why: row.why,
-        detail: `${row.count} calls to ${row.token}, ${row.alternative} covers the same ground`,
+        detail: `${row.bare} bare calls to ${row.token} (${row.count - row.bare} already go through a wrapper), ${row.alternative} covers the same ground`,
       });
     }
     if (row.count >= cfg.errorRate.minCalls && row.errorShare >= cfg.errorRate.share) {

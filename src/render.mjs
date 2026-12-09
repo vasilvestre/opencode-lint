@@ -17,6 +17,7 @@ export function render(report, { title = "opencode-lint report", source = "" } =
       <td><span class="sev ${f.severity}">${f.severity}</span></td>
       <td><code>${esc(f.token)}</code></td>
       <td class="num">${f.count}</td>
+      <td class="num">${f.bare ?? ""}</td>
       <td class="share">${bar(f.share, f.severity)}<span class="pct">${pct(f.share)}</span></td>
       <td>${f.alternative ? `<code>${esc(f.alternative)}</code>` : ""}</td>
       <td class="why">${esc(f.why ?? "")}</td>
@@ -85,7 +86,7 @@ export function render(report, { title = "opencode-lint report", source = "" } =
 
   <h2>Findings (${findings.length})</h2>
   <table id="findings">
-    <thead><tr><th>severity</th><th>command</th><th class="num">calls</th><th>share</th><th>try</th><th>why</th></tr></thead>
+    <thead><tr><th>severity</th><th>command</th><th class="num">calls</th><th class="num">bare</th><th>share</th><th>try</th><th>why</th></tr></thead>
     <tbody>
 ${findingRows}
     </tbody>

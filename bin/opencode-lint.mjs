@@ -40,5 +40,6 @@ writeFileSync(join(out, "index.html"), body);
 
 const top = report.findings.slice(0, 5);
 console.log(`${report.totals.calls.toLocaleString("en")} calls, ${report.totals.sessions.toLocaleString("en")} sessions, ${report.findings.length} findings`);
-for (const f of top) console.log(`  ${f.severity.padEnd(6)} ${f.token.padEnd(10)} ${String(f.count).padStart(6)}  ${f.alternative ?? ""}`);
+console.log("  sev    tool        calls   bare");
+for (const f of top) console.log(`  ${f.severity.padEnd(6)} ${f.token.padEnd(10).slice(0, 10)} ${String(f.count).padStart(6)} ${String(f.bare ?? "-").padStart(6)}  ${f.alternative ?? ""}`);
 console.log(`\nwrote ${join(out, "index.html")} and ${join(out, "report.json")}`);

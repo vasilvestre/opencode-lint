@@ -36,7 +36,7 @@
 </style>
 <main>
   <h1>opencode-lint, sample data</h1>
-  <p class="meta">dataset /home/vsilvestre/projects/oss/opencode-lint/examples/sample.json &middot; generated 2026-12-09 21:05 &middot; first token only, no command text is stored</p>
+  <p class="meta">dataset /home/vsilvestre/projects/oss/opencode-lint/examples/sample.json &middot; generated 2026-12-09 21:06 &middot; first token only, no command text is stored</p>
 
   <div class="cards">
     <div class="card"><b>594</b><span>shell calls</span></div>
@@ -47,11 +47,12 @@
 
   <h2>Findings (20)</h2>
   <table id="findings">
-    <thead><tr><th>severity</th><th>command</th><th class="num">calls</th><th>share</th><th>try</th><th>why</th></tr></thead>
+    <thead><tr><th>severity</th><th>command</th><th class="num">calls</th><th class="num">bare</th><th>share</th><th>try</th><th>why</th></tr></thead>
     <tbody>
 <tr>
       <td><span class="sev high">high</span></td>
       <td><code>grep</code></td>
+      <td class="num">96</td>
       <td class="num">96</td>
       <td class="share"><span class="bar high"><span style="width:16.2%"></span></span><span class="pct">16.2%</span></td>
       <td><code>rg</code></td>
@@ -61,6 +62,7 @@
       <td><span class="sev high">high</span></td>
       <td><code>find</code></td>
       <td class="num">72</td>
+      <td class="num">72</td>
       <td class="share"><span class="bar high"><span style="width:12.1%"></span></span><span class="pct">12.1%</span></td>
       <td><code>fd / glob</code></td>
       <td class="why">fd is faster, respects .gitignore, and the glob tool replaces the common case</td>
@@ -68,6 +70,7 @@
 <tr>
       <td><span class="sev high">high</span></td>
       <td><code>cat</code></td>
+      <td class="num">54</td>
       <td class="num">54</td>
       <td class="share"><span class="bar high"><span style="width:9.1%"></span></span><span class="pct">9.1%</span></td>
       <td><code>read / bat</code></td>
@@ -77,6 +80,7 @@
       <td><span class="sev high">high</span></td>
       <td><code>ls</code></td>
       <td class="num">41</td>
+      <td class="num">41</td>
       <td class="share"><span class="bar high"><span style="width:6.9%"></span></span><span class="pct">6.9%</span></td>
       <td><code>glob / eza</code></td>
       <td class="why">the glob tool lists files without a shell call</td>
@@ -84,6 +88,7 @@
 <tr>
       <td><span class="sev medium">medium</span></td>
       <td><code>curl</code></td>
+      <td class="num">22</td>
       <td class="num">22</td>
       <td class="share"><span class="bar medium"><span style="width:3.7%"></span></span><span class="pct">3.7%</span></td>
       <td><code>xh</code></td>
@@ -93,6 +98,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>sed</code></td>
       <td class="num">18</td>
+      <td class="num">18</td>
       <td class="share"><span class="bar medium"><span style="width:3.0%"></span></span><span class="pct">3.0%</span></td>
       <td><code>sd / edit</code></td>
       <td class="why">sd has no escaping rules to learn, and edits belong in the edit tool</td>
@@ -100,6 +106,7 @@
 <tr>
       <td><span class="sev medium">medium</span></td>
       <td><code>ping</code></td>
+      <td class="num">9</td>
       <td class="num">9</td>
       <td class="share"><span class="bar medium"><span style="width:1.5%"></span></span><span class="pct">1.5%</span></td>
       <td><code>gping</code></td>
@@ -109,6 +116,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>history</code></td>
       <td class="num">7</td>
+      <td class="num">7</td>
       <td class="share"><span class="bar medium"><span style="width:1.2%"></span></span><span class="pct">1.2%</span></td>
       <td><code>atuin search</code></td>
       <td class="why">atuin indexes exit codes, duration and output, and syncs across machines</td>
@@ -117,6 +125,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>grep</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -125,6 +134,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>docker</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -133,6 +143,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>find</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -141,6 +152,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>git</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -149,6 +161,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>cat</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -157,6 +170,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>ls</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -165,6 +179,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>gh</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -173,6 +188,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>npm</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -181,6 +197,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>rg</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -189,6 +206,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>curl</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -197,6 +215,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>sed</code></td>
       <td class="num">6</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>
@@ -205,6 +224,7 @@
       <td><span class="sev medium">medium</span></td>
       <td><code>make</code></td>
       <td class="num">3</td>
+      <td class="num"></td>
       <td class="share"><span class="bar medium"><span style="width:50.0%"></span></span><span class="pct">50.0%</span></td>
       <td></td>
       <td class="why">the same command repeated inside one session is a loop, not progress</td>

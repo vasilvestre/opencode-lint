@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:05:50.919Z",
+  "generatedAt": "2026-12-09T21:06:58.973Z",
   "totals": {
     "calls": 594,
     "sessions": 6,
@@ -10,6 +10,7 @@
     {
       "token": "grep",
       "count": 96,
+      "bare": 96,
       "share": 0.16161616161616163,
       "errors": 0,
       "errorShare": 0,
@@ -20,6 +21,7 @@
     {
       "token": "docker",
       "count": 88,
+      "bare": 88,
       "share": 0.14814814814814814,
       "errors": 0,
       "errorShare": 0,
@@ -30,6 +32,7 @@
     {
       "token": "find",
       "count": 72,
+      "bare": 72,
       "share": 0.12121212121212122,
       "errors": 0,
       "errorShare": 0,
@@ -40,6 +43,7 @@
     {
       "token": "git",
       "count": 63,
+      "bare": 63,
       "share": 0.10606060606060606,
       "errors": 0,
       "errorShare": 0,
@@ -50,6 +54,7 @@
     {
       "token": "cat",
       "count": 54,
+      "bare": 54,
       "share": 0.09090909090909091,
       "errors": 0,
       "errorShare": 0,
@@ -60,6 +65,7 @@
     {
       "token": "ls",
       "count": 41,
+      "bare": 41,
       "share": 0.06902356902356903,
       "errors": 0,
       "errorShare": 0,
@@ -70,6 +76,7 @@
     {
       "token": "gh",
       "count": 37,
+      "bare": 37,
       "share": 0.06228956228956229,
       "errors": 0,
       "errorShare": 0,
@@ -80,6 +87,7 @@
     {
       "token": "npm",
       "count": 31,
+      "bare": 31,
       "share": 0.05218855218855219,
       "errors": 11,
       "errorShare": 0.3548387096774194,
@@ -90,6 +98,7 @@
     {
       "token": "rg",
       "count": 29,
+      "bare": 29,
       "share": 0.04882154882154882,
       "errors": 0,
       "errorShare": 0,
@@ -100,6 +109,7 @@
     {
       "token": "make",
       "count": 27,
+      "bare": 27,
       "share": 0.045454545454545456,
       "errors": 0,
       "errorShare": 0,
@@ -110,6 +120,7 @@
     {
       "token": "curl",
       "count": 22,
+      "bare": 22,
       "share": 0.037037037037037035,
       "errors": 0,
       "errorShare": 0,
@@ -120,6 +131,7 @@
     {
       "token": "sed",
       "count": 18,
+      "bare": 18,
       "share": 0.030303030303030304,
       "errors": 0,
       "errorShare": 0,
@@ -130,6 +142,7 @@
     {
       "token": "ping",
       "count": 9,
+      "bare": 9,
       "share": 0.015151515151515152,
       "errors": 0,
       "errorShare": 0,
@@ -140,6 +153,7 @@
     {
       "token": "history",
       "count": 7,
+      "bare": 7,
       "share": 0.011784511784511785,
       "errors": 0,
       "errorShare": 0,
@@ -154,80 +168,88 @@
       "severity": "high",
       "token": "grep",
       "count": 96,
+      "bare": 96,
       "share": 0.16161616161616163,
       "alternative": "rg",
       "why": "ripgrep skips ignored files, honours .gitignore, and is faster on large trees",
-      "detail": "96 calls to grep, rg covers the same ground"
+      "detail": "96 bare calls to grep (0 already go through a wrapper), rg covers the same ground"
     },
     {
       "kind": "substitution",
       "severity": "high",
       "token": "find",
       "count": 72,
+      "bare": 72,
       "share": 0.12121212121212122,
       "alternative": "fd / glob",
       "why": "fd is faster, respects .gitignore, and the glob tool replaces the common case",
-      "detail": "72 calls to find, fd / glob covers the same ground"
+      "detail": "72 bare calls to find (0 already go through a wrapper), fd / glob covers the same ground"
     },
     {
       "kind": "substitution",
       "severity": "high",
       "token": "cat",
       "count": 54,
+      "bare": 54,
       "share": 0.09090909090909091,
       "alternative": "read / bat",
       "why": "the read tool returns line numbers and records the file as read",
-      "detail": "54 calls to cat, read / bat covers the same ground"
+      "detail": "54 bare calls to cat (0 already go through a wrapper), read / bat covers the same ground"
     },
     {
       "kind": "substitution",
       "severity": "high",
       "token": "ls",
       "count": 41,
+      "bare": 41,
       "share": 0.06902356902356903,
       "alternative": "glob / eza",
       "why": "the glob tool lists files without a shell call",
-      "detail": "41 calls to ls, glob / eza covers the same ground"
+      "detail": "41 bare calls to ls (0 already go through a wrapper), glob / eza covers the same ground"
     },
     {
       "kind": "substitution",
       "severity": "medium",
       "token": "curl",
       "count": 22,
+      "bare": 22,
       "share": 0.037037037037037035,
       "alternative": "xh",
       "why": "xh prints colourised headers and JSON, and reads less like a flag puzzle",
-      "detail": "22 calls to curl, xh covers the same ground"
+      "detail": "22 bare calls to curl (0 already go through a wrapper), xh covers the same ground"
     },
     {
       "kind": "substitution",
       "severity": "medium",
       "token": "sed",
       "count": 18,
+      "bare": 18,
       "share": 0.030303030303030304,
       "alternative": "sd / edit",
       "why": "sd has no escaping rules to learn, and edits belong in the edit tool",
-      "detail": "18 calls to sed, sd / edit covers the same ground"
+      "detail": "18 bare calls to sed (0 already go through a wrapper), sd / edit covers the same ground"
     },
     {
       "kind": "substitution",
       "severity": "medium",
       "token": "ping",
       "count": 9,
+      "bare": 9,
       "share": 0.015151515151515152,
       "alternative": "gping",
       "why": "gping plots latency over time",
-      "detail": "9 calls to ping, gping covers the same ground"
+      "detail": "9 bare calls to ping (0 already go through a wrapper), gping covers the same ground"
     },
     {
       "kind": "substitution",
       "severity": "medium",
       "token": "history",
       "count": 7,
+      "bare": 7,
       "share": 0.011784511784511785,
       "alternative": "atuin search",
       "why": "atuin indexes exit codes, duration and output, and syncs across machines",
-      "detail": "7 calls to history, atuin search covers the same ground"
+      "detail": "7 bare calls to history (0 already go through a wrapper), atuin search covers the same ground"
     },
     {
       "kind": "repeat",
