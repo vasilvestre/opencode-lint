@@ -1,0 +1,2972 @@
+[
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "grep -rn \"useEffect\" src/",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "find . -name \"*.tsx\" -not -path \"*/node_modules/*\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "cat package.json",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "ls -la src/components",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "docker compose ps",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "git status --porcelain",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "gh pr view 42 --json title,state",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "rg --files -g \"*.md\"",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "curl -sS https://api.example.com/health",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "sed -n \"1,40p\" README.md",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-1",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-4",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-1",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-4",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-1",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-4",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-1",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-4",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-1",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-4",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "npm run build",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "npm run build",
+  "status": "error"
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "make test",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "make test",
+  "status": null
+ },
+ {
+  "session": "sample-0",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "ping -c 3 example.com",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "history | tail -20",
+  "status": "completed"
+ },
+ {
+  "session": "sample-1",
+  "command": "history | tail -20",
+  "status": "completed"
+ },
+ {
+  "session": "sample-2",
+  "command": "history | tail -20",
+  "status": "completed"
+ },
+ {
+  "session": "sample-3",
+  "command": "history | tail -20",
+  "status": "completed"
+ },
+ {
+  "session": "sample-4",
+  "command": "history | tail -20",
+  "status": "completed"
+ },
+ {
+  "session": "sample-5",
+  "command": "history | tail -20",
+  "status": "completed"
+ },
+ {
+  "session": "sample-0",
+  "command": "history | tail -20",
+  "status": "completed"
+ }
+]

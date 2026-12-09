@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>opencode-lint, sample data</title>
+<style>
+  :root { --bg:#0f1115; --panel:#171a21; --line:#242a35; --text:#d7dce5; --dim:#8b95a7;
+          --high:#ff6b6b; --medium:#e3b341; --low:#57ab5a; --accent:#6ea8fe; }
+  * { box-sizing:border-box }
+  body { margin:0; padding:32px 20px 64px; background:var(--bg); color:var(--text);
+         font:15px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif }
+  main { max-width:1000px; margin:0 auto }
+  h1 { font-size:22px; margin:0 0 4px }
+  .meta { color:var(--dim); font-size:13px; margin-bottom:28px }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:32px }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 16px }
+  .card b { display:block; font-size:26px; font-weight:650; letter-spacing:-.02em }
+  .card span { color:var(--dim); font-size:12px; text-transform:uppercase; letter-spacing:.06em }
+  h2 { font-size:15px; margin:32px 0 10px; color:var(--dim); text-transform:uppercase; letter-spacing:.06em }
+  table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden }
+  th,td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:middle }
+  th { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--dim); cursor:pointer; user-select:none }
+  tr:last-child td { border-bottom:0 }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; width:80px }
+  td.share { width:190px }
+  .bar { display:inline-block; width:110px; height:7px; background:#242a35; border-radius:4px; overflow:hidden; vertical-align:middle }
+  .bar > span { display:block; height:100%; background:var(--accent) }
+  .bar.high > span { background:var(--high) } .bar.medium > span { background:var(--medium) } .bar.low > span { background:var(--low) }
+  .pct { color:var(--dim); font-size:12px; margin-left:8px; font-variant-numeric:tabular-nums }
+  code { font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace; color:#e6edf3; background:#1e2430; padding:1px 5px; border-radius:4px }
+  .sev { font-size:10.5px; text-transform:uppercase; letter-spacing:.06em; padding:2px 7px; border-radius:999px; border:1px solid }
+  .sev.high { color:var(--high); border-color:var(--high) } .sev.medium { color:var(--medium); border-color:var(--medium) } .sev.low { color:var(--low); border-color:var(--low) }
+  .why { color:var(--dim); font-size:13px }
+  .empty { color:var(--dim); text-align:center; padding:24px }
+  footer { margin-top:36px; color:var(--dim); font-size:12.5px; border-top:1px solid var(--line); padding-top:14px }
+</style>
+<main>
+  <h1>opencode-lint, sample data</h1>
+  <p class="meta">dataset /home/vsilvestre/projects/oss/opencode-lint/examples/sample.json &middot; generated 2026-12-09 20:58 &middot; first token only, no command text is stored</p>
+
+  <div class="cards">
+    <div class="card"><b>594</b><span>shell calls</span></div>
+    <div class="card"><b>6</b><span>sessions</span></div>
+    <div class="card"><b>14</b><span>distinct commands</span></div>
+    <div class="card"><b>319</b><span>with a better tool</span></div>
+  </div>
+
+  <h2>Findings (20)</h2>
+  <table id="findings">
+    <thead><tr><th>severity</th><th>command</th><th class="num">calls</th><th>share</th><th>try</th><th>why</th></tr></thead>
+    <tbody>
+<tr>
+      <td><span class="sev high">high</span></td>
+      <td><code>grep</code></td>
+      <td class="num">96</td>
+      <td class="share"><span class="bar high"><span style="width:16.2%"></span></span><span class="pct">16.2%</span></td>
+      <td><code>rg</code></td>
+      <td class="why">ripgrep skips ignored files, honours .gitignore, and is faster on large trees</td>
+    </tr>
+<tr>
+      <td><span class="sev high">high</span></td>
+      <td><code>find</code></td>
+      <td class="num">72</td>
+      <td class="share"><span class="bar high"><span style="width:12.1%"></span></span><span class="pct">12.1%</span></td>
+      <td><code>fd / glob</code></td>
+      <td class="why">fd is faster, respects .gitignore, and the glob tool replaces the common case</td>
+    </tr>
+<tr>
+      <td><span class="sev high">high</span></td>
+      <td><code>cat</code></td>
+      <td class="num">54</td>
+      <td class="share"><span class="bar high"><span style="width:9.1%"></span></span><span class="pct">9.1%</span></td>
+      <td><code>read / bat</code></td>
+      <td class="why">the read tool returns line numbers and records the file as read</td>
+    </tr>
+<tr>
+      <td><span class="sev high">high</span></td>
+      <td><code>ls</code></td>
+      <td class="num">41</td>
+      <td class="share"><span class="bar high"><span style="width:6.9%"></span></span><span class="pct">6.9%</span></td>
+      <td><code>glob / eza</code></td>
+      <td class="why">the glob tool lists files without a shell call</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>curl</code></td>
+      <td class="num">22</td>
+      <td class="share"><span class="bar medium"><span style="width:3.7%"></span></span><span class="pct">3.7%</span></td>
+      <td><code>xh</code></td>
+      <td class="why">xh prints colourised headers and JSON, and reads less like a flag puzzle</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>sed</code></td>
+      <td class="num">18</td>
+      <td class="share"><span class="bar medium"><span style="width:3.0%"></span></span><span class="pct">3.0%</span></td>
+      <td><code>sd / edit</code></td>
+      <td class="why">sd has no escaping rules to learn, and edits belong in the edit tool</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>ping</code></td>
+      <td class="num">9</td>
+      <td class="share"><span class="bar medium"><span style="width:1.5%"></span></span><span class="pct">1.5%</span></td>
+      <td><code>gping</code></td>
+      <td class="why">gping plots latency over time</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>history</code></td>
+      <td class="num">7</td>
+      <td class="share"><span class="bar medium"><span style="width:1.2%"></span></span><span class="pct">1.2%</span></td>
+      <td><code>atuin search</code></td>
+      <td class="why">atuin indexes exit codes, duration and output, and syncs across machines</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>grep</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>docker</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>find</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>git</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>cat</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>ls</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>gh</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>npm</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>rg</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>curl</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>sed</code></td>
+      <td class="num">6</td>
+      <td class="share"><span class="bar medium"><span style="width:100.0%"></span></span><span class="pct">100.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+<tr>
+      <td><span class="sev medium">medium</span></td>
+      <td><code>make</code></td>
+      <td class="num">3</td>
+      <td class="share"><span class="bar medium"><span style="width:50.0%"></span></span><span class="pct">50.0%</span></td>
+      <td></td>
+      <td class="why">the same command repeated inside one session is a loop, not progress</td>
+    </tr>
+    </tbody>
+  </table>
+
+  <h2>Command histogram</h2>
+  <table id="histogram">
+    <thead><tr><th>first token</th><th class="num">calls</th><th>relative</th><th>try</th></tr></thead>
+    <tbody>
+<tr>
+      <td><code>grep</code></td>
+      <td class="num">96</td>
+      <td class="share"><span class="bar "><span style="width:100.0%"></span></span></td>
+      <td><code>rg</code></td>
+    </tr>
+<tr>
+      <td><code>docker</code></td>
+      <td class="num">88</td>
+      <td class="share"><span class="bar "><span style="width:91.7%"></span></span></td>
+      <td></td>
+    </tr>
+<tr>
+      <td><code>find</code></td>
+      <td class="num">72</td>
+      <td class="share"><span class="bar "><span style="width:75.0%"></span></span></td>
+      <td><code>fd / glob</code></td>
+    </tr>
+<tr>
+      <td><code>git</code></td>
+      <td class="num">63</td>
+      <td class="share"><span class="bar "><span style="width:65.6%"></span></span></td>
+      <td></td>
+    </tr>
+<tr>
+      <td><code>cat</code></td>
+      <td class="num">54</td>
+      <td class="share"><span class="bar "><span style="width:56.3%"></span></span></td>
+      <td><code>read / bat</code></td>
+    </tr>
+<tr>
+      <td><code>ls</code></td>
+      <td class="num">41</td>
+      <td class="share"><span class="bar "><span style="width:42.7%"></span></span></td>
+      <td><code>glob / eza</code></td>
+    </tr>
+<tr>
+      <td><code>gh</code></td>
+      <td class="num">37</td>
+      <td class="share"><span class="bar "><span style="width:38.5%"></span></span></td>
+      <td></td>
+    </tr>
+<tr>
+      <td><code>npm</code></td>
+      <td class="num">31</td>
+      <td class="share"><span class="bar "><span style="width:32.3%"></span></span></td>
+      <td></td>
+    </tr>
+<tr>
+      <td><code>rg</code></td>
+      <td class="num">29</td>
+      <td class="share"><span class="bar "><span style="width:30.2%"></span></span></td>
+      <td></td>
+    </tr>
+<tr>
+      <td><code>make</code></td>
+      <td class="num">27</td>
+      <td class="share"><span class="bar "><span style="width:28.1%"></span></span></td>
+      <td></td>
+    </tr>
+<tr>
+      <td><code>curl</code></td>
+      <td class="num">22</td>
+      <td class="share"><span class="bar "><span style="width:22.9%"></span></span></td>
+      <td><code>xh</code></td>
+    </tr>
+<tr>
+      <td><code>sed</code></td>
+      <td class="num">18</td>
+      <td class="share"><span class="bar "><span style="width:18.8%"></span></span></td>
+      <td><code>sd / edit</code></td>
+    </tr>
+<tr>
+      <td><code>ping</code></td>
+      <td class="num">9</td>
+      <td class="share"><span class="bar "><span style="width:9.4%"></span></span></td>
+      <td><code>gping</code></td>
+    </tr>
+<tr>
+      <td><code>history</code></td>
+      <td class="num">7</td>
+      <td class="share"><span class="bar "><span style="width:7.3%"></span></span></td>
+      <td><code>atuin search</code></td>
+    </tr>
+    </tbody>
+  </table>
+
+  <footer>
+    <a href="https://github.com/vasilvestre/opencode-lint">opencode-lint</a> reads a local session database and reports
+    the shape of shell usage. It keeps the first token and counts, never the command line, so a report is safe to share.
+  </footer>
+</main>
+<script>
+  document.querySelectorAll("table").forEach((table) => {
+    table.querySelectorAll("th").forEach((th, index) => {
+      th.addEventListener("click", () => {
+        const body = table.tBodies[0];
+        const rows = [...body.rows];
+        const numeric = th.classList.contains("num");
+        const dir = th.dataset.dir === "asc" ? -1 : 1;
+        th.dataset.dir = th.dataset.dir === "asc" ? "desc" : "asc";
+        rows.sort((a, b) => {
+          const x = a.cells[index].textContent.trim();
+          const y = b.cells[index].textContent.trim();
+          return numeric ? dir * (Number(x.replace(/\D/g, "")) - Number(y.replace(/\D/g, ""))) : dir * x.localeCompare(y);
+        });
+        rows.forEach((row) => body.appendChild(row));
+      });
+    });
+  });
+</script>
+</html>

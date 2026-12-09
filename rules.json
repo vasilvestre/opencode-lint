@@ -1,0 +1,31 @@
+{
+  "$comment": "Add a row to alternatives to teach the tool a new replacement. Nothing else needs to change.",
+  "wrappers": ["rtk", "sudo", "time", "env", "nohup", "command", "exec", "nice", "stdbuf", "xargs"],
+  "minShare": 0.005,
+  "thrashRepeats": 3,
+  "errorRate": { "minCalls": 50, "share": 0.2 },
+  "alternatives": {
+    "grep": { "alt": "rg", "why": "ripgrep skips ignored files, honours .gitignore, and is faster on large trees" },
+    "egrep": { "alt": "rg", "why": "same as grep, and egrep is deprecated" },
+    "fgrep": { "alt": "rg -F", "why": "same as grep, fixed-string mode" },
+    "find": { "alt": "fd / glob", "why": "fd is faster, respects .gitignore, and the glob tool replaces the common case" },
+    "cat": { "alt": "read / bat", "why": "the read tool returns line numbers and records the file as read" },
+    "head": { "alt": "read (offset, limit)", "why": "the read tool pages instead of a shell round trip" },
+    "tail": { "alt": "read (offset, limit)", "why": "the read tool pages instead of a shell round trip" },
+    "sed": { "alt": "sd / edit", "why": "sd has no escaping rules to learn, and edits belong in the edit tool" },
+    "awk": { "alt": "qsv / mlr", "why": "named field operations beat positional awk on tabular data" },
+    "ls": { "alt": "glob / eza", "why": "the glob tool lists files without a shell call" },
+    "curl": { "alt": "xh", "why": "xh prints colourised headers and JSON, and reads less like a flag puzzle" },
+    "diff": { "alt": "delta", "why": "delta renders diffs with syntax and hunk structure" },
+    "du": { "alt": "dust", "why": "dust sorts and graphs in one pass" },
+    "ps": { "alt": "procs", "why": "procs is sortable, tree-aware, and shows ports" },
+    "top": { "alt": "btop", "why": "btop graphs per core and per process" },
+    "htop": { "alt": "btop", "why": "btop graphs per core and per process" },
+    "ping": { "alt": "gping", "why": "gping plots latency over time" },
+    "mtr": { "alt": "trippy", "why": "trippy is a live TUI with per-hop statistics" },
+    "dig": { "alt": "doggo", "why": "doggo prints colourised, readable DNS answers" },
+    "history": { "alt": "atuin search", "why": "atuin indexes exit codes, duration and output, and syncs across machines" },
+    "time": { "alt": "hyperfine", "why": "hyperfine warms up, repeats, and reports statistics" },
+    "wget": { "alt": "xh --download", "why": "one HTTP client instead of two" }
+  }
+}

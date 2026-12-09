@@ -1,0 +1,134 @@
+// Pure analysis: no filesystem, no database, so the tests run without a session.
+export const DEFAULTS = {
+  wrappers: ["rtk", "sudo", "time", "env", "nohup", "command", "exec", "nice", "stdbuf", "xargs"],
+  alternatives: {},
+  minShare: 0.005,
+  thrashRepeats: 3,
+  errorRate: { minCalls: 50, share: 0.2 },
+};
+
+const ASSIGNMENT = /^\s*(?:[A-Za-z_][A-Za-z0-9_]*=(?:"[^"]*"|'[^']*'|\S*)\s+)+/;
+const CD_PREFIX = /^\s*(?:cd|pushd)\s+[^\s;&|]+\s*(?:&&|;)\s*/;
+
+/** Collapse a shell command to its first meaningful token, past wrappers and prefixes. */
+export function shapeOf(command, wrappers = DEFAULTS.wrappers) {
+  let rest = String(command ?? "").replace(ASSIGNMENT, "").replace(CD_PREFIX, "");
+  let token = "";
+  for (let i = 0; i < 6; i += 1) {
+    const words = rest.split(/[\s;|&<>()]+/).filter(Boolean);
+    if (words.length === 0) return { token: "", args: "" };
+    token = words[0];
+    const base = token.split("/").pop();
+    if (!wrappers.includes(base)) {
+      return { token: base, args: rest.slice(rest.indexOf(token) + token.length) };
+    }
+    rest = rest.slice(rest.indexOf(token) + token.length);
+    // A wrapper carries its own flags and numbers: `sudo -E`, `nice -n 10`, `xargs -0`.
+    rest = rest.replace(/^\s*(?:-\S+\s+|\d+\s+)+/, "");
+  }
+  return { token: token.split("/").pop(), args: "" };
+}
+
+export function isError(status) {
+  return typeof status === "string" && status.toLowerCase() !== "completed";
+}
+
+function severityOf(share) {
+  if (share >= 0.05) return "high";
+  if (share >= 0.01) return "medium";
+  return "low";
+}
+
+export function analyze(records, config = {}) {
+  const cfg = { ...DEFAULTS, ...config, errorRate: { ...DEFAULTS.errorRate, ...(config.errorRate || {}) } };
+  const total = records.length;
+  const counts = new Map();
+  const errorCounts = new Map();
+  const sessions = new Set();
+  const seen = new Map();
+  const thrash = new Map();
+
+  for (const record of records) {
+    const { token } = shapeOf(record.command, cfg.wrappers);
+    if (!token) continue;
+    sessions.add(record.session);
+    counts.set(token, (counts.get(token) || 0) + 1);
+    if (isError(record.status)) errorCounts.set(token, (errorCounts.get(token) || 0) + 1);
+
+    const key = `${record.session}\u0000${String(record.command ?? "").replace(/\s+/g, " ").trim()}`;
+    const seenCount = (seen.get(key) || 0) + 1;
+    seen.set(key, seenCount);
+    if (seenCount === cfg.thrashRepeats) thrash.set(token, (thrash.get(token) || 0) + 1);
+  }
+
+  const rows = [...counts.entries()]
+    .map(([token, count]) => {
+      const rule = cfg.alternatives[token];
+      return {
+        token,
+        count,
+        share: total ? count / total : 0,
+        errors: errorCounts.get(token) || 0,
+        errorShare: count ? (errorCounts.get(token) || 0) / count : 0,
+        alternative: rule?.alt ?? null,
+        why: rule?.why ?? null,
+        sessions: sessions.size,
+      };
+    })
+    .sort((a, b) => b.count - a.count);
+
+  const findings = [];
+  for (const row of rows) {
+    if (row.alternative && row.share >= cfg.minShare) {
+      findings.push({
+        kind: "substitution",
+        severity: severityOf(row.share),
+        token: row.token,
+        count: row.count,
+        share: row.share,
+        alternative: row.alternative,
+        why: row.why,
+        detail: `${row.count} calls to ${row.token}, ${row.alternative} covers the same ground`,
+      });
+    }
+    if (row.count >= cfg.errorRate.minCalls && row.errorShare >= cfg.errorRate.share) {
+      findings.push({
+        kind: "error-rate",
+        severity: row.errorShare >= 0.4 ? "high" : "medium",
+        token: row.token,
+        count: row.count,
+        share: row.errorShare,
+        alternative: null,
+        why: "a high failure share means the calls need different flags, not more retries",
+        detail: `${row.errors} of ${row.count} ${row.token} calls failed`,
+      });
+    }
+    if (thrash.has(row.token)) {
+      findings.push({
+        kind: "repeat",
+        severity: "medium",
+        token: row.token,
+        count: thrash.get(row.token),
+        share: thrash.get(row.token) / Math.max(sessions.size, 1),
+        alternative: null,
+        why: "the same command repeated inside one session is a loop, not progress",
+        detail: `${thrash.get(row.token)} sessions repeated an identical ${row.token} command ${cfg.thrashRepeats} or more times`,
+      });
+    }
+  }
+
+  const order = { high: 0, medium: 1, low: 2 };
+  findings.sort((a, b) => order[a.severity] - order[b.severity] || b.count - a.count);
+
+  return {
+    generatedAt: new Date().toISOString(),
+    totals: {
+      calls: total,
+      sessions: sessions.size,
+      distinctTokens: counts.size,
+      withAlternative: rows.filter((r) => r.alternative).reduce((sum, r) => sum + r.count, 0),
+    },
+    histogram: rows.slice(0, 25),
+    findings,
+  };
+}
