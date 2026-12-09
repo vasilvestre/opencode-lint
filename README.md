@@ -58,7 +58,10 @@ Three findings, each computed from counts, never from a guess:
 | --- | --- | --- |
 | `substitution` | the first token has a known replacement and is used often enough to matter | 0.5 % of all calls |
 | `error-rate` | a command fails often enough that its flags are wrong | 20 % of 50 or more calls |
-| `repeat` | the same command appears three times or more inside one session | 3 repeats |
+| `repeat` | the same command appears three times or more inside one session, in enough sessions to matter | 3 repeats, 0.5 % of sessions |
+
+A call still in flight when the session ended has status `running`. It counts as
+a call, never as a failure.
 
 Thresholds live in `rules.json`. Nothing else in the code knows about `grep` or
 `rg`.

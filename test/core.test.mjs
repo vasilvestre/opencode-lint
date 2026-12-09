@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { analyze, shapeOf } from "../src/core.mjs";
+import { analyze, isError, shapeOf } from "../src/core.mjs";
 
 test("shapeOf skips env assignments, cd prefixes and wrappers", () => {
   assert.equal(shapeOf("CI=true npm test").token, "npm");
@@ -54,4 +54,13 @@ test("analyze never keeps the command text in the report", () => {
   const report = analyze(records, {});
   assert.equal(JSON.stringify(report).includes("SECRETVALUE"), false);
   assert.equal(JSON.stringify(report).includes("bearer"), false);
+});
+
+test("a call still running when the session ended is not a failure", () => {
+  const records = Array.from({ length: 60 }, () => ({ session: "s1", command: "gh pr view 1", status: "running" }));
+  const report = analyze(records, {});
+  assert.equal(report.findings.some((f) => f.kind === "error-rate"), false);
+  assert.ok(isError("error"));
+  assert.equal(isError("running"), false);
+  assert.equal(isError("completed"), false);
 });

@@ -30,7 +30,10 @@ export function shapeOf(command, wrappers = DEFAULTS.wrappers) {
 }
 
 export function isError(status) {
-  return typeof status === "string" && status.toLowerCase() !== "completed";
+  if (typeof status !== "string") return false;
+  const s = status.toLowerCase();
+  // "running" is a call still in flight when the session ended, not a failure.
+  return s !== "completed" && s !== "running";
 }
 
 function severityOf(share) {
@@ -45,6 +48,7 @@ export function analyze(records, config = {}) {
   const counts = new Map();
   const errorCounts = new Map();
   const sessions = new Set();
+  const tokenSessions = new Map();
   const seen = new Map();
   const thrash = new Map();
 
@@ -53,6 +57,8 @@ export function analyze(records, config = {}) {
     if (!token) continue;
     sessions.add(record.session);
     counts.set(token, (counts.get(token) || 0) + 1);
+    if (!tokenSessions.has(token)) tokenSessions.set(token, new Set());
+    tokenSessions.get(token).add(record.session);
     if (isError(record.status)) errorCounts.set(token, (errorCounts.get(token) || 0) + 1);
 
     const key = `${record.session}\u0000${String(record.command ?? "").replace(/\s+/g, " ").trim()}`;
@@ -72,7 +78,7 @@ export function analyze(records, config = {}) {
         errorShare: count ? (errorCounts.get(token) || 0) / count : 0,
         alternative: rule?.alt ?? null,
         why: rule?.why ?? null,
-        sessions: sessions.size,
+        sessions: tokenSessions.get(token).size,
       };
     })
     .sort((a, b) => b.count - a.count);
@@ -103,7 +109,8 @@ export function analyze(records, config = {}) {
         detail: `${row.errors} of ${row.count} ${row.token} calls failed`,
       });
     }
-    if (thrash.has(row.token)) {
+    // A repeat matters by how many sessions it costs, so it shares the substitution floor.
+    if ((thrash.get(row.token) || 0) / Math.max(sessions.size, 1) >= cfg.minShare) {
       findings.push({
         kind: "repeat",
         severity: "medium",

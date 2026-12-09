@@ -3,6 +3,7 @@
   "wrappers": ["rtk", "sudo", "time", "env", "nohup", "command", "exec", "nice", "stdbuf", "xargs"],
   "minShare": 0.005,
   "thrashRepeats": 3,
+
   "errorRate": { "minCalls": 50, "share": 0.2 },
   "alternatives": {
     "grep": { "alt": "rg", "why": "ripgrep skips ignored files, honours .gitignore, and is faster on large trees" },
