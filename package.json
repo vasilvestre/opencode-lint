@@ -7,7 +7,7 @@
   "files": ["bin", "src", "rules.json"],
   "engines": { "node": ">=22.5" },
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test test/*.test.mjs",
     "demo": "node bin/opencode-lint.mjs --from examples/sample.json --out docs --title \"opencode-lint, sample data\""
   },
   "keywords": ["opencode", "claude-code", "agent", "harness", "diagnostics", "sqlite"],

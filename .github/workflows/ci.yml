@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - name: Unit tests
-        run: node --test test/
+        run: node --test test/*.test.mjs
       - name: End to end on the sample dataset
         run: node bin/opencode-lint.mjs --from examples/sample.json --out /tmp/report
       - name: The report must not leak command text
