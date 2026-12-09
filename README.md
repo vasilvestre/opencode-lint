@@ -66,6 +66,44 @@ a call, never as a failure.
 Thresholds live in `rules.json`. Nothing else in the code knows about `grep` or
 `rg`.
 
+## Act on it
+
+The report is input for an agent, not a to-do list. Most "try this" columns are
+wrong on a given machine, because the binary may already be installed under
+another name, or missing. So the prompt checks before it recommends.
+
+Paste this into your agent, in the repository whose sessions you measured:
+
+```
+Read out/report.json, produced by opencode-lint.
+
+For each substitution finding, in this order:
+1. Run `command -v <binary>` for every binary the finding names. On Debian and
+   Ubuntu the name may differ: fd is fdfind, bat is batcat.
+2. If it is installed, install nothing. Give me the one line to add to
+   AGENTS.md that makes the agent prefer it, and the file it belongs in.
+3. If it is missing, install nothing. Give me the package name, the install
+   command for this machine, and the download size. Ask me first.
+4. If the finding names a tool the project already standardizes on, keep the
+   project's tool.
+
+For each repeat finding, install nothing. Give me the rule that stops the loop.
+
+Skip any finding under 200 bare calls: the cost of a new binary outweighs the
+tokens it saves.
+
+Answer with one table (finding, bare calls, binary, installed, action, why in
+one line), then a single diff for AGENTS.md. Run no install yourself.
+```
+
+Two rules make that prompt safe. It never installs, so the decision stays
+yours. And it reads `out/report.json`, which holds counts and tool names only,
+so you can paste it anywhere: no command line, no argument, no token.
+
+A reasonable first pass on this machine: `rg` was already installed, so the
+action is one line in `AGENTS.md`, and `fd`, `bat`, `eza`, `xh` and `sd` were
+not, so the answer was five questions rather than five installs.
+
 ## Teach it a new replacement
 
 Open `rules.json`, add one row under `alternatives`, done. No build, no release,
