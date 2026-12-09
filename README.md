@@ -1,18 +1,23 @@
 # opencode-lint
 
-Reads your local OpenCode sessions and tells you where the agent uses the wrong
-shell command. `grep` 7 343 times when `rg` was installed, `find -name` 4 929
-times when a glob would do, `cd x && cmd` 20 318 times when the shell tool takes
-a working directory.
+Reads your local OpenCode v2 sessions and tells you where the agent uses the
+wrong shell command. Bare `grep` 9 221 times in seventeen days when the `grep`
+tool was right there, `sed -i` 2 128 times when the `edit` tool exists, `cat`
+871 times when `read` does.
 
 It is deterministic. Same database, same numbers, no model call, no API key, no
 telemetry. It counts, it ranks, it explains.
 
 ## What it reads
 
-OpenCode stores every session in SQLite at `~/.local/share/opencode/opencode.db`.
-Each tool call is one row in `part`, with the command in `data`. The tool reads
-that table, keeps the **first token** of each command, and discards the rest.
+OpenCode v2 stores every session in SQLite at `~/.local/share/opencode/opencode.db`.
+Each tool call is one row in `session_part`, with the command in `data`, and the
+agent name in `session_v2`. The tool reads those two tables, keeps the **first
+token** of each command, and discards the rest.
+
+It reads v2 only. The v1 tables (`part`, `message`) stopped receiving rows in
+October 2026; a report built from them describes the past, so the tool refuses
+to open a database that has no `session_part`.
 
 That last part is the safety property: no command line, no argument, no
 credential ever reaches the report. Only names and counts do, so a report is
@@ -25,10 +30,12 @@ node bin/opencode-lint.mjs
 ```
 
 ```
-69 245 calls, 3 542 sessions, 71 findings
-  high   grep         7343  rg
-  high   find         4929  fd / glob
-  medium ls           2972  glob / eza
+24 705 calls, 696 sessions, 13 findings
+  sev    tool        calls   bare
+  high   grep         9613   9221  rg
+  high   sed          2130   2128  sd / edit
+  medium ls           1243   1181  glob / eza
+  medium cat           871    871  read / bat
   ...
 wrote out/index.html and out/report.json
 ```
