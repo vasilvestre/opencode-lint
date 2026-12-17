@@ -45,8 +45,33 @@ test("analyze reports a command with a high failure share", () => {
 
 test("analyze reports identical commands repeated inside one session", () => {
   const records = Array.from({ length: 3 }, () => ({ session: "s1", command: "make build", status: "completed" }));
-  const report = analyze(records, { thrashRepeats: 3 });
+  const report = analyze(records, { thrashRepeats: 3, repeat: { minSessions: 1, share: 0 } });
   assert.ok(report.findings.find((f) => f.kind === "repeat"));
+});
+
+test("analyze reports a repeat that clears the session floor", () => {
+  const records = [
+    ...Array.from({ length: 25 }, (_, i) =>
+      Array.from({ length: 3 }, () => ({ session: `loop${i}`, command: "make build", status: "completed" })),
+    ).flat(),
+    ...Array.from({ length: 75 }, (_, i) => ({ session: `idle${i}`, command: "git status", status: "completed" })),
+  ];
+  const report = analyze(records, {});
+  const finding = report.findings.find((f) => f.kind === "repeat" && f.token === "make");
+  assert.ok(finding, "expected a repeat finding");
+  assert.equal(finding.count, 25);
+});
+
+test("analyze ignores a repeat in 13 sessions out of 1708", () => {
+  const records = [
+    ...Array.from({ length: 13 }, (_, i) =>
+      Array.from({ length: 3 }, () => ({ session: `loop${i}`, command: "git status", status: "completed" })),
+    ).flat(),
+    ...Array.from({ length: 1695 }, (_, i) => ({ session: `idle${i}`, command: "echo hi", status: "completed" })),
+  ];
+  const report = analyze(records, {});
+  assert.equal(report.totals.sessions, 1708);
+  assert.equal(report.findings.some((f) => f.kind === "repeat"), false);
 });
 
 test("analyze never keeps the command text in the report", () => {

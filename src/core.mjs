@@ -5,6 +5,7 @@ export const DEFAULTS = {
   minShare: 0.005,
   thrashRepeats: 3,
   errorRate: { minCalls: 50, share: 0.2 },
+  repeat: { minSessions: 20, share: 0.02 },
 };
 
 const ASSIGNMENT = /^\s*(?:[A-Za-z_][A-Za-z0-9_]*=(?:"[^"]*"|'[^']*'|\S*)\s+)+/;
@@ -45,7 +46,12 @@ function severityOf(share) {
 }
 
 export function analyze(records, config = {}) {
-  const cfg = { ...DEFAULTS, ...config, errorRate: { ...DEFAULTS.errorRate, ...(config.errorRate || {}) } };
+  const cfg = {
+    ...DEFAULTS,
+    ...config,
+    errorRate: { ...DEFAULTS.errorRate, ...(config.errorRate || {}) },
+    repeat: { ...DEFAULTS.repeat, ...(config.repeat || {}) },
+  };
   const total = records.length;
   const counts = new Map();
   const bare = new Map();
@@ -115,8 +121,9 @@ export function analyze(records, config = {}) {
         detail: `${row.errors} of ${row.count} ${row.token} calls failed`,
       });
     }
-    // A repeat matters by how many sessions it costs, so it shares the substitution floor.
-    if ((thrash.get(row.token) || 0) / Math.max(sessions.size, 1) >= cfg.minShare) {
+    // A repeat needs both a session floor and a share floor, so a handful of sessions in thousands stays quiet.
+    const repeatCount = thrash.get(row.token) || 0;
+    if (repeatCount >= cfg.repeat.minSessions && repeatCount / Math.max(sessions.size, 1) >= cfg.repeat.share) {
       findings.push({
         kind: "repeat",
         severity: "medium",
