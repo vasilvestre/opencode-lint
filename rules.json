@@ -13,7 +13,7 @@
     "cat": { "alt": "read / bat", "why": "the read tool returns line numbers and records the file as read" },
     "head": { "alt": "read (offset, limit)", "why": "the read tool pages instead of a shell round trip" },
     "tail": { "alt": "read (offset, limit)", "why": "the read tool pages instead of a shell round trip" },
-    "sed": { "alt": "sd / edit", "why": "sd has no escaping rules to learn, and edits belong in the edit tool" },
+    "sed": { "alt": "edit / read (offset, limit)", "why": "edits belong in the edit tool, and read (offset, limit) pages without a sed round trip" },
     "awk": { "alt": "qsv / mlr", "why": "named field operations beat positional awk on tabular data" },
     "ls": { "alt": "glob / eza", "why": "the glob tool lists files without a shell call" },
     "curl": { "alt": "xh", "why": "xh prints colourised headers and JSON, and reads less like a flag puzzle" },
