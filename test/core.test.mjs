@@ -11,6 +11,24 @@ test("shapeOf skips env assignments, cd prefixes and wrappers", () => {
   assert.equal(shapeOf("").token, "");
 });
 
+test("analyze counts every segment of a chained command", () => {
+  const records = [
+    ...Array.from({ length: 20 }, () => ({ session: "s1", command: "cd /repo && grep -rn foo src", status: "completed" })),
+    { session: "s2", command: "cat file; sed -n 1p file", status: "completed" },
+    { session: "s3", command: "echo 'a && b' | grep -q x", status: "completed" },
+  ];
+  const report = analyze(records, { alternatives: { grep: { alt: "rg", why: "faster" } } });
+  const substitution = report.findings.find((f) => f.kind === "substitution" && f.token === "grep");
+  assert.ok(substitution, "expected grep from the second half of the chain");
+  assert.equal(substitution.count, 21);
+  const byToken = Object.fromEntries(report.histogram.map((r) => [r.token, r.count]));
+  assert.equal(byToken.cat, 1);
+  assert.equal(byToken.sed, 1);
+  assert.equal(byToken.cd, 20);
+  assert.equal(byToken.echo, 1);
+  assert.equal(report.totals.calls, 44);
+});
+
 test("analyze flags a command that has a cheaper replacement", () => {
   const records = Array.from({ length: 40 }, (_, i) => ({ session: `s${i % 2}`, command: `grep -rn foo src`, status: "completed" }));
   const report = analyze(records, { alternatives: { grep: { alt: "rg", why: "faster" } } });

@@ -10,6 +10,41 @@ export const DEFAULTS = {
 const ASSIGNMENT = /^\s*(?:[A-Za-z_][A-Za-z0-9_]*=(?:"[^"]*"|'[^']*'|\S*)\s+)+/;
 const CD_PREFIX = /^\s*(?:cd|pushd)\s+[^\s;&|]+\s*(?:&&|;)\s*/;
 
+// Split a command chain quote-aware on &&, ||, | and ; so each segment is counted.
+function splitChain(command) {
+  const parts = [];
+  let buf = "";
+  let quote = null;
+  for (let i = 0; i < command.length; i += 1) {
+    const ch = command[i];
+    if (quote) {
+      buf += ch;
+      if (ch === quote && command[i - 1] !== "\\") quote = null;
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+      buf += ch;
+      continue;
+    }
+    const two = command.slice(i, i + 2);
+    if (two === "&&" || two === "||") {
+      parts.push(buf);
+      buf = "";
+      i += 1;
+      continue;
+    }
+    if (ch === "|" || ch === ";") {
+      parts.push(buf);
+      buf = "";
+      continue;
+    }
+    buf += ch;
+  }
+  parts.push(buf);
+  return parts.map((part) => part.trim()).filter(Boolean);
+}
+
 /** Collapse a shell command to its first meaningful token, past wrappers and prefixes. */
 export function shapeOf(command, wrappers = DEFAULTS.wrappers) {
   let rest = String(command ?? "").replace(ASSIGNMENT, "").replace(CD_PREFIX, "");
@@ -46,7 +81,7 @@ function severityOf(share) {
 
 export function analyze(records, config = {}) {
   const cfg = { ...DEFAULTS, ...config, errorRate: { ...DEFAULTS.errorRate, ...(config.errorRate || {}) } };
-  const total = records.length;
+  let total = 0;
   const counts = new Map();
   const bare = new Map();
   const errorCounts = new Map();
@@ -56,19 +91,22 @@ export function analyze(records, config = {}) {
   const thrash = new Map();
 
   for (const record of records) {
-    const { token, wrapped } = shapeOf(record.command, cfg.wrappers);
-    if (!token) continue;
-    sessions.add(record.session);
-    counts.set(token, (counts.get(token) || 0) + 1);
-    if (!wrapped) bare.set(token, (bare.get(token) || 0) + 1);
-    if (!tokenSessions.has(token)) tokenSessions.set(token, new Set());
-    tokenSessions.get(token).add(record.session);
-    if (isError(record.status)) errorCounts.set(token, (errorCounts.get(token) || 0) + 1);
+    for (const segment of splitChain(String(record.command ?? ""))) {
+      const { token, wrapped } = shapeOf(segment, cfg.wrappers);
+      if (!token) continue;
+      total += 1;
+      sessions.add(record.session);
+      counts.set(token, (counts.get(token) || 0) + 1);
+      if (!wrapped) bare.set(token, (bare.get(token) || 0) + 1);
+      if (!tokenSessions.has(token)) tokenSessions.set(token, new Set());
+      tokenSessions.get(token).add(record.session);
+      if (isError(record.status)) errorCounts.set(token, (errorCounts.get(token) || 0) + 1);
 
-    const key = `${record.session}\u0000${String(record.command ?? "").replace(/\s+/g, " ").trim()}`;
-    const seenCount = (seen.get(key) || 0) + 1;
-    seen.set(key, seenCount);
-    if (seenCount === cfg.thrashRepeats) thrash.set(token, (thrash.get(token) || 0) + 1);
+      const key = `${record.session}\u0000${segment.replace(/\s+/g, " ").trim()}`;
+      const seenCount = (seen.get(key) || 0) + 1;
+      seen.set(key, seenCount);
+      if (seenCount === cfg.thrashRepeats) thrash.set(token, (thrash.get(token) || 0) + 1);
+    }
   }
 
   const rows = [...counts.entries()]
