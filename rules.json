@@ -5,6 +5,7 @@
   "thrashRepeats": 3,
 
   "errorRate": { "minCalls": 50, "share": 0.2 },
+  "repeat": { "minSessions": 20, "share": 0.02 },
   "alternatives": {
     "grep": { "alt": "rg", "why": "ripgrep skips ignored files, honours .gitignore, and is faster on large trees" },
     "egrep": { "alt": "rg", "why": "same as grep, and egrep is deprecated" },
