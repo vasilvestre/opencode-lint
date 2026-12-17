@@ -32,6 +32,42 @@ export function shapeOf(command, wrappers = DEFAULTS.wrappers) {
   return { token: token.split("/").pop(), args: "", wrapped };
 }
 
+/** Split a command on &&, ||, | and ; outside quotes, so a quoted separator stays in its segment. */
+export function splitSegments(command) {
+  const parts = [];
+  let buf = "";
+  let quote = null;
+  const text = String(command ?? "");
+  for (let i = 0; i < text.length; i += 1) {
+    const ch = text[i];
+    if (quote) {
+      buf += ch;
+      if (ch === quote && text[i - 1] !== "\\") quote = null;
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+      buf += ch;
+      continue;
+    }
+    const two = text.slice(i, i + 2);
+    if (two === "&&" || two === "||") {
+      parts.push(buf);
+      buf = "";
+      i += 1;
+      continue;
+    }
+    if (ch === "|" || ch === ";") {
+      parts.push(buf);
+      buf = "";
+      continue;
+    }
+    buf += ch;
+  }
+  parts.push(buf);
+  return parts;
+}
+
 export function isError(status) {
   if (typeof status !== "string") return false;
   const s = status.toLowerCase();
@@ -62,19 +98,22 @@ export function analyze(records, config = {}) {
   const thrash = new Map();
 
   for (const record of records) {
-    const { token, wrapped } = shapeOf(record.command, cfg.wrappers);
-    if (!token) continue;
-    sessions.add(record.session);
-    counts.set(token, (counts.get(token) || 0) + 1);
-    if (!wrapped) bare.set(token, (bare.get(token) || 0) + 1);
-    if (!tokenSessions.has(token)) tokenSessions.set(token, new Set());
-    tokenSessions.get(token).add(record.session);
-    if (isError(record.status)) errorCounts.set(token, (errorCounts.get(token) || 0) + 1);
+    for (const segment of splitSegments(record.command)) {
+      if (!segment.trim()) continue;
+      const { token, wrapped } = shapeOf(segment, cfg.wrappers);
+      if (!token) continue;
+      sessions.add(record.session);
+      counts.set(token, (counts.get(token) || 0) + 1);
+      if (!wrapped) bare.set(token, (bare.get(token) || 0) + 1);
+      if (!tokenSessions.has(token)) tokenSessions.set(token, new Set());
+      tokenSessions.get(token).add(record.session);
+      if (isError(record.status)) errorCounts.set(token, (errorCounts.get(token) || 0) + 1);
 
-    const key = `${record.session}\u0000${String(record.command ?? "").replace(/\s+/g, " ").trim()}`;
-    const seenCount = (seen.get(key) || 0) + 1;
-    seen.set(key, seenCount);
-    if (seenCount === cfg.thrashRepeats) thrash.set(token, (thrash.get(token) || 0) + 1);
+      const key = `${record.session}\u0000${segment.replace(/\s+/g, " ").trim()}`;
+      const seenCount = (seen.get(key) || 0) + 1;
+      seen.set(key, seenCount);
+      if (seenCount === cfg.thrashRepeats) thrash.set(token, (thrash.get(token) || 0) + 1);
+    }
   }
 
   const rows = [...counts.entries()]
