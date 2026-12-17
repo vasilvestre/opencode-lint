@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { analyze, isError, shapeOf } from "../src/core.mjs";
+import { analyze, isError, shapeOf, splitSegments } from "../src/core.mjs";
 
 test("shapeOf skips env assignments, cd prefixes and wrappers", () => {
   assert.equal(shapeOf("CI=true npm test").token, "npm");
@@ -88,4 +88,46 @@ test("a call still running when the session ended is not a failure", () => {
   assert.ok(isError("error"));
   assert.equal(isError("running"), false);
   assert.equal(isError("completed"), false);
+});
+
+test("analyze counts the grep after a cd prefix in a chain", () => {
+  const report = analyze(
+    [{ session: "s1", command: "cd x && grep -rn foo src", status: "completed" }],
+    {},
+  );
+  assert.equal(report.totals.calls, 1);
+  assert.equal(report.histogram.find((row) => row.token === "grep")?.count, 1);
+});
+
+test("analyze counts every segment separated by a semicolon", () => {
+  const report = analyze(
+    [{ session: "s1", command: "cat f; sed -i s/a/b/ f", status: "completed" }],
+    {},
+  );
+  assert.equal(report.totals.calls, 1);
+  assert.equal(report.histogram.find((row) => row.token === "cat")?.count, 1);
+  assert.equal(report.histogram.find((row) => row.token === "sed")?.count, 1);
+});
+
+test("a separator inside quotes does not split a segment", () => {
+  assert.deepEqual(splitSegments('echo "a && b" && grep x').map((s) => s.trim()), [
+    'echo "a && b"',
+    "grep x",
+  ]);
+  const report = analyze(
+    [{ session: "s1", command: 'grep -rn "foo && sed -i x" src', status: "completed" }],
+    {},
+  );
+  assert.equal(report.histogram.find((row) => row.token === "grep")?.count, 1);
+  assert.equal(report.histogram.find((row) => row.token === "sed"), undefined);
+});
+
+test("analyze skips empty segments between separators", () => {
+  const report = analyze(
+    [{ session: "s1", command: "grep x && && ; | wc -l", status: "completed" }],
+    {},
+  );
+  assert.equal(report.totals.calls, 1);
+  assert.equal(report.histogram.find((row) => row.token === "grep")?.count, 1);
+  assert.equal(report.histogram.find((row) => row.token === "wc")?.count, 1);
 });
