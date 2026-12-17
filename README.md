@@ -33,7 +33,7 @@ node bin/opencode-lint.mjs
 24 705 calls, 696 sessions, 13 findings
   sev    tool        calls   bare
   high   grep         9613   9221  rg
-  high   sed          2130   2128  sd / edit
+  high   sed          2130   2128  edit / read
   medium ls           1243   1181  glob / eza
   medium cat           871    871  read / bat
   ...
@@ -108,8 +108,8 @@ yours. And it reads `out/report.json`, which holds counts and tool names only,
 so you can paste it anywhere: no command line, no argument, no token.
 
 A reasonable first pass on this machine: `rg` was already installed, so the
-action is one line in `AGENTS.md`, and `fd`, `bat`, `eza`, `xh` and `sd` were
-not, so the answer was five questions rather than five installs.
+action is one line in `AGENTS.md`, and `fd`, `bat`, `eza` and `xh` were
+not, so the answer was four questions rather than four installs.
 
 ## Teach it a new replacement
 
